@@ -25,7 +25,7 @@ while guess != secret_word:
     print(f"Attempts left: {guess_limit - guess_count}")
 
     if guess_count == 1:
-        print("Hint: Famous video game character.")
+        print("Hint: Famous video game character, spelled backwards.")
     if guess_count == 2:
         print("Hint: He was Borned in the 90`s as a mascot for the Sega Genesis/Mega Drive.")
     if guess_count == 4:
