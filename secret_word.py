@@ -7,7 +7,7 @@ print("""Welcome to the secret word Game
 You got 5 tries to guess the word!""")
 
 while guess != secret_word:
-    guess = input("Guess a letter: ")
+    guess = input("Guess the word: ")
     guess_count += 1
 
     if guess == secret_word:
@@ -26,5 +26,7 @@ while guess != secret_word:
 
     if guess_count == 1:
         print("Hint: Famous video game character.")
+    if guess_count == 2:
+        print("Hint: Borned in the 90`s as a mascot for the Sega Genesis/Mega Drive.")
     if guess_count == 4:
-        print("Hint: My favorite character in games since I was 4, spelled backwards.")
+        print("Final Hint: It wears red shoes and most recently got his 3rd movie with Jim Carrey in the cast.")
