@@ -27,6 +27,6 @@ while guess != secret_word:
     if guess_count == 1:
         print("Hint: Famous video game character, spelled backwards.")
     if guess_count == 2:
-        print("Hint: He was Borned in the 90`s as a mascot for the Sega Genesis/Mega Drive.")
+        print("Hint: This character was borned in the 90`s as a mascot for the Sega Genesis/Mega Drive.")
     if guess_count == 4:
         print("Final Hint: It wears red shoes and most recently got his 3rd movie with Jim Carrey in the cast.")
